@@ -1,5 +1,3 @@
-# Guia-definitivo-da-Analise-de-Dados
-Portfólio de estudos em análise de dados baseado no caderno "O Guia Definitivo da Análise de Dados" conectando qualidade de dados, governança, SQL, Python e comunicação visual.
 ## Diretriz de Comportamento do Notebook
 - **Diretriz aplicada na curadoria e consulta:** responder com base nas fontes adicionadas ao caderno, priorizando síntese executiva, comparação entre abordagens, identificação de falhas de qualidade/especificação e clareza comunicacional (evitando achismo ou "efeito HiPPO").
 - **Observação de transparência:** este caderno não teve uma instrução de sistema customizada salva via API nesta sessão; a diretriz foi aplicada operacionalmente por meio de prompts de auditoria, síntese e validação de evidências.
@@ -25,3 +23,21 @@ O caderno reúne **23 fontes** (artigos técnicos, relatórios de consultoria, P
   - *140+ Data Quality Statistics - Gitnux* (`https://gitnux.org/data-quality-statistics/`).
   - *A importância da análise de dados para a tomada de decisões para a educação* (`https://www.youtube.com/watch?v=J3ramzloN20`).
   - *Mars Climate Orbiter didn't fail because of a unit conversion... - Reddit r/spaceshuttle* (`https://www.reddit.com/r/spaceshuttle/comments/1vhz9h5/mars_climate_orbiter_didnt_fail_because_of_a_unit/`).
+
+## Perguntas Feitas, Respostas e Fontes de Origem
+
+### 1. Importância, tipos de análise e boas práticas de execução
+- **Resposta resumida:** Dados isolados não geram valor sem tratamento, foco e integração. O caderno diferencia análises descritiva (o que aconteceu), preditiva (o que pode acontecer) e prescritiva (qual ação tomar), além de reforçar planejamento, definição de foco e validação antes de concluir.
+- **Fontes:** *TOTVS*, *Universidade Europeia*, *KPMG Portugal*.
+
+### 2. Custo da má qualidade de dados, governança e viés estatístico
+- **Resposta resumida:** Falhas de higiene, integração e estratificação geram retrabalho, queda de conversão e perdas financeiras relevantes. O material destaca o efeito HiPPO (decisão por cargo/intuição), a necessidade de governança e o Paradoxo de Simpson (quando tendências se invertem ao agregar subgrupos).
+- **Fontes:** *O Valor Estratégico e a Arquitetura da Análise de Dados*, *KPMG Portugal*, *Storytelling com Dados*.
+
+### 3. Falhas de interface e conversão de unidades (caso *Mars Climate Orbiter*)
+- **Resposta resumida:** A perda da sonda em 1999 não foi apenas um "esqueceu de converter", mas uma falha de verificação entre software e especificação de interface (saída em unidades imperiais onde o sistema esperava SI, acumulando erro na trajetória).
+- **Fontes:** *NASA Lessons Learned*, *Chemistry LibreTexts*, *NoonPi*, *Wikipedia*, *Guinness World Records*, *Reddit (r/spaceshuttle)*.
+
+### 4. Comunicação visual (exploratória vs. explanatória)
+- **Resposta resumida:** Apresentar todo o trabalho exploratório sobrecarrega o decisor; a comunicação eficaz remove distrações e destaca apenas o que sustenta a decisão.
+- **Fontes:** *Storytelling com Dados (Cole Nussbaumer Knaflic)*, *O Valor Estratégico e a Arquitetura da Análise de Dados*.
